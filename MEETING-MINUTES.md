@@ -6,11 +6,13 @@ MAIN IDEA
 Easily find people to study with
 
 USER STORIES / FEATURES
-Login - Each user has an account. Facebook login.
-Schedule - Enter your school schedule.
-Study Buddy - Match with someone that wants to study the same class and show common availability.
-Landing Page
+**Login - Each user has an account. Facebook login.**
+**Schedule - Enter your school schedule.**
+**Study Buddy - Match with someone that wants to study the same class and show common availability.**
+**Landing Page**
+
 -------- SPRINT 1 ---------
+
 Schedule an appointment with TA/Professor - Enter time, date, place.
 Upload/Download Problem Sets - Documents, txt, PDF.
 Chat forum/system - upload questions to teacher TA to be answered.	
