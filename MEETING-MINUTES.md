@@ -1,6 +1,6 @@
 Welcome to the SOEN341 wiki!
 
-Meeting #1 January 25, 2017 - 10:00am
+**Meeting #1 January 25, 2017 - 10:00am**
 
 MAIN IDEA
 Easily find people to study with
@@ -27,7 +27,7 @@ Thursday Evening - After 5:30?
 -----------------------------------------------
 
 
-Meeting #2 January 26, 2017 - 9:30am
+**Meeting #2 January 26, 2017 - 9:30am**
 
 
 Touching a bit on Laravel as an option for backend
@@ -36,7 +36,7 @@ Bootstrap framework for frontend
 
 ----------------------------------------------
 
-Meeting with TA #1 January 
+**Meeting with TA #1 January 27, 2017**
 
 Conveying idea: 
 WebApp. Explanation of buddy system. Using Laravel Framework, would include database. Schedulers, landing page, appointments.
