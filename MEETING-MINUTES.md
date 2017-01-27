@@ -24,7 +24,7 @@ AVAILABILITIES
 Monday Evening - After 4?
 Thursday Evening - After 5:30?
 
-
+-----------------------------------------------
 
 
 Meeting #2 January 26, 2017 - 9:30am
