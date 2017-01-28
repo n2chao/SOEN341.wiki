@@ -9,6 +9,7 @@ This step is simpler for Linux user, just git clone the directory to non-root fo
 
 ## 2. Composer Update
 Quickly run the composer update command in case.
+
 `$ composer update`
 
 ## 3. Set Up Database Connection
@@ -25,26 +26,32 @@ DB_PASSWORD=your_password
 After that, save it as .env file. This is Important!
 
 ## 3. Setup the Key
-This one is simple, but make sure you've done step 2 above, which is renaming the file.  
+This one is simple, but make sure you've done step 2 above, which is renaming the file.
+
 `$ php artisan key:generate`
 And Laravel will automatically generate random key for you.
 
 ## 4. Run The Website
 ### Windows User
 Redirect your XAMPP server to the public directory of the Quiz-App folder  
+
 `http://127.0.0.1/quiz-app/public`
 
 ### Fellow Mac User
 If you know how to use MAMP, just set it up. Else, you can type:  
+
 `$ php artisan serve`
 
 ### Fellow Linux User
 If you know how to use Apache, just set it up. Else, you can type:  
+
 `$ php artisan serve`
 Windows user can use this command also.
 
 ## 5. Sync Database (required for each pull)
 Run the migrate and seed command to create/update the database.
 This step is required each time one pulls from the master.  
+
 ```$ php artisan migrate```
+
 ```$ php artisan db:seed```
