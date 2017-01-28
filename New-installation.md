@@ -65,6 +65,8 @@ If you know how to use MAMP, just set it up. Else, you can type:
 
 `$ php artisan serve`
 
+*REMEMBER TO BE IN THE LARAVEL FOLDER TO RUN ARTISAN COMMANDS!!
+
 ### Fellow Linux User
 If you know how to use Apache, just set it up. Else, you can type:  
 
