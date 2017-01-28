@@ -13,14 +13,13 @@ Quickly run the composer update command in case.
 
 ## 3. Set Up Database Connection
 Open up the .env.example and edit this line:
-'
-DB_CONNECTION=mysql
+'DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=homestead
 DB_USERNAME=your_username
-DB_PASSWORD=your_password
-'
+DB_PASSWORD=your_password'
+
 After that, save it as .env file. This is Important!
 
 ## 3. Setup the Key
