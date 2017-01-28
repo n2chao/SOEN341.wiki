@@ -14,6 +14,16 @@ Quickly run the composer update command in case.
 
 ## 3. Set Up Database Connection
 Open up the .env.example and edit this line:  
+```
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=homestead
+DB_USERNAME=your_username
+DB_PASSWORD=your_password
+```
+After that, save it as .env file. This is Important!
+
 The credentials are given when MAMP is launched.
 Click on Webstart page
 
@@ -31,19 +41,6 @@ click on new (left column)->type whatever name you want (ex: buddyme), click cre
 In this case:
 
 [![Screen Shot 2017-01-27 at 7.50.33 PM.png](https://s24.postimg.org/m2sjxm8vp/Screen_Shot_2017_01_27_at_7_50_33_PM.png)](https://postimg.org/image/knqz8w7sh/)
-
-```DB_DATABASE=buddyme```
-
-```
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=homestead
-DB_USERNAME=your_username
-DB_PASSWORD=your_password
-```
-
-After that, save it as .env file. This is Important!
 
 ## 3. Setup the Key
 This one is simple, but make sure you've done step 2 above, which is renaming the file.
