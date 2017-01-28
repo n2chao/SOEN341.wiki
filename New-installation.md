@@ -1,8 +1,8 @@
 I'm assuming most of you encounter because you're using Git Clone, just for note, if you check the .gitignore file, you can see that .env is excluded from push for security reason. Just follow these steps:
 
 ## 1. Clone the directory
-### If you're git cloning using Windows
-If you're using XAMPP, things are simple. Just clone the whole directory to your XAMPP. If you run the built-in server php artisan serve, just follow along this step, then run the server in the end.
+### If you're git cloning using Windows or Mac
+If you're using MAMP, things are simple. Just clone the whole directory to your MAMP. If you run the built-in server php artisan serve, just follow along this step, then run the server in the end.
 
 ### If you're git cloning using Ubuntu or fellow Linux
 This step is simpler for Linux user, just git clone the directory to non-root folder. No need for XAMPP/LAMPP, you can use the built-in server.
@@ -33,12 +33,7 @@ This one is simple, but make sure you've done step 2 above, which is renaming th
 And Laravel will automatically generate random key for you.
 
 ## 4. Run The Website
-### Windows User
-Redirect your XAMPP server to the public directory of the Quiz-App folder  
-
-`http://127.0.0.1/quiz-app/public`
-
-### Fellow Mac User
+### Windows and Mac User
 If you know how to use MAMP, just set it up. Else, you can type:  
 
 `$ php artisan serve`
