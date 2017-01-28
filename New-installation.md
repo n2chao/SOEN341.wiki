@@ -24,9 +24,6 @@ Scroll down to get the host,port,username,password
 [![Screen Shot 2017-01-27 at 7.40.36 PM.png](https://s27.postimg.org/sd68kprv7/Screen_Shot_2017_01_27_at_7_40_36_PM.png)](https://postimg.org/image/s0euej9lb/)
 
 If you haven't created a database, then create a new database by going to tools->phpmyadmin
-Once in phpmyadmin
-
-[![Screen Shot 2017-01-27 at 7.40.36 PM.png](https://s27.postimg.org/sd68kprv7/Screen_Shot_2017_01_27_at_7_40_36_PM.png)](https://postimg.org/image/s0euej9lb/)
 
 click on new (left column)->type whatever name you want (ex: buddyme), click create.
 In this case:
