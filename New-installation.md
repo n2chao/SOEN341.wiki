@@ -1,4 +1,8 @@
-I'm assuming most of you encounter because you're using Git Clone, just for note, if you check the .gitignore file, you can see that .env is excluded from push for security reason. Just follow these steps:
+I'm assuming most of you encounter because you're using Git Clone, just for note, if you check the .gitignore file, you can see that .env is excluded from push for security reason. 
+
+# REMEMBER TO BE IN THE LARAVEL FOLDER TO RUN ARTISAN COMMANDS!!
+
+Just follow these steps:
 
 ## 1. Clone the directory
 ### If you're git cloning using Windows or Mac
@@ -64,8 +68,6 @@ And Laravel will automatically generate random key for you.
 If you know how to use MAMP, just set it up. Else, you can type:  
 
 `$ php artisan serve`
-
-*REMEMBER TO BE IN THE LARAVEL FOLDER TO RUN ARTISAN COMMANDS!!
 
 ### Fellow Linux User
 If you know how to use Apache, just set it up. Else, you can type:  
