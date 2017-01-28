@@ -13,26 +13,30 @@ Quickly run the composer update command in case.
 
 ## 3. Set Up Database Connection
 Open up the .env.example and edit this line:
-'DB_CONNECTION=mysql
+`DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=homestead
 DB_USERNAME=your_username
-DB_PASSWORD=your_password'
+DB_PASSWORD=your_password`
 
 After that, save it as .env file. This is Important!
 
 ## 3. Setup the Key
 This one is simple, but make sure you've done step 2 above, which is renaming the file.
-'$ php artisan key:generate'
+`$ php artisan key:generate`
 And Laravel will automatically generate random key for you.
 
 ## 4. Run The Website
 ### Windows User
 Redirect your XAMPP server to the public directory of the Quiz-App folder
-'http://127.0.0.1/quiz-app/public'
+`http://127.0.0.1/quiz-app/public`
+
+### Fellow Mac User
+If you know how to use MAMP, just set it up. Else, you can type:
+`$ php artisan serve`
 
 ### Fellow Linux User
 If you know how to use Apache, just set it up. Else, you can type:
-'$ php artisan serve'
+`$ php artisan serve`
 Windows user can use this command also.
