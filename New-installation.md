@@ -12,7 +12,7 @@ Quickly run the composer update command in case.
 `$ composer update`
 
 ## 3. Set Up Database Connection
-Open up the .env.example and edit this line:
+Open up the .env.example and edit this line:  
 `
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
@@ -44,6 +44,6 @@ If you know how to use Apache, just set it up. Else, you can type:
 Windows user can use this command also.
 
 ## 5. Sync Database
-Run the migrate and seed command to create/update the database.
+Run the migrate and seed command to create/update the database.  
 `$ php artisan migrate`
 `$ php artisan db:seed`
