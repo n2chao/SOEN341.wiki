@@ -38,9 +38,19 @@ If you haven't created a database, then create a new database by going to tools-
 [![Screen Shot 2017-01-27 at 7.49.37 PM.png](https://s27.postimg.org/scj9nv3rn/Screen_Shot_2017_01_27_at_7_49_37_PM.png)](https://postimg.org/image/wlnzq170v/)
 
 click on new (left column)->type whatever name you want (ex: buddyme), click create.
-In this case:
 
 [![Screen Shot 2017-01-27 at 7.50.33 PM.png](https://s24.postimg.org/m2sjxm8vp/Screen_Shot_2017_01_27_at_7_50_33_PM.png)](https://postimg.org/image/knqz8w7sh/)
+
+In this example the edited '.env' file looks like this:
+
+```
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=buddyme
+DB_USERNAME=root
+DB_PASSWORD=root
+```
 
 ## 3. Setup the Key
 This one is simple, but make sure you've done step 2 above, which is renaming the file.
