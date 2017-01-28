@@ -1,0 +1,39 @@
+I'm assuming most of you encounter because you're using Git Clone, just for note, if you check the .gitignore file, you can see that .env is excluded from push for security reason. Just follow these steps:
+
+## 1. Clone the directory
+### If you're git cloning using Windows
+If you're using XAMPP, things are simple. Just clone the whole directory to your XAMPP. If you run the built-in server php artisan serve, just follow along this step, then run the server in the end.
+
+### If you're git cloning using Ubuntu or fellow Linux
+This step is simpler for Linux user, just git clone the directory to non-root folder. No need for XAMPP/LAMPP, you can use the built-in server.
+
+## 2. Composer Update
+Quickly run the composer update command in case.
+`$ composer update`
+
+## 3. Set Up Database Connection
+Open up the .env.example and edit this line:
+'
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=homestead
+DB_USERNAME=your_username
+DB_PASSWORD=your_password
+'
+After that, save it as .env file. This is Important!
+
+## 3. Setup the Key
+This one is simple, but make sure you've done step 2 above, which is renaming the file.
+'$ php artisan key:generate'
+And Laravel will automatically generate random key for you.
+
+## 4. Run The Website
+### Windows User
+Redirect your XAMPP server to the public directory of the Quiz-App folder
+'http://127.0.0.1/quiz-app/public'
+
+### Fellow Linux User
+If you know how to use Apache, just set it up. Else, you can type:
+'$ php artisan serve'
+Windows user can use this command also.
