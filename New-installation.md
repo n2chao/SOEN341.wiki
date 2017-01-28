@@ -40,3 +40,8 @@ If you know how to use MAMP, just set it up. Else, you can type:
 If you know how to use Apache, just set it up. Else, you can type:
 `$ php artisan serve`
 Windows user can use this command also.
+
+## 5. Sync Database
+Run the migrate and seed command to create/update the database
+`$ php artisan migrate`
+`$ php artisan db:seed`
