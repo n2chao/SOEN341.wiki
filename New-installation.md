@@ -14,7 +14,19 @@ Quickly run the composer update command in case.
 
 ## 3. Set Up Database Connection
 Open up the .env.example and edit this line:  
-The credentials are given when MAMP is launched
+The credentials are given when MAMP is launched.
+Click on Webstart page
+
+[![Screen Shot 2017-01-27 at 7.40.29 PM.png](https://s24.postimg.org/60z40uudh/Screen_Shot_2017_01_27_at_7_40_29_PM.png)](https://postimg.org/image/j54odjmf5/)
+
+Scroll down to get the host,port,username,password
+
+[![Screen Shot 2017-01-27 at 7.40.36 PM.png](https://s27.postimg.org/sd68kprv7/Screen_Shot_2017_01_27_at_7_40_36_PM.png)](https://postimg.org/image/s0euej9lb/)
+
+If you haven't created a database, then create a new database by going to tools->phpmyadmin
+Once in phpmyadmin, click on new (left column)->type whatever name you want (ex: buddyme), click create.
+In this case:
+'''DB_DATABASE=buddyme'''
 
 ```
 DB_CONNECTION=mysql
