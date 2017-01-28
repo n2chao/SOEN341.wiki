@@ -14,6 +14,8 @@ Quickly run the composer update command in case.
 
 ## 3. Set Up Database Connection
 Open up the .env.example and edit this line:  
+The credentials are given when MAMP is launched
+
 ```
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
