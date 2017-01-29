@@ -1,3 +1,5 @@
+#!!INSTALL HOMESTEAD INSTEAD OF THIS!!
+
 I'm assuming most of you encounter because you're using Git Clone, just for note, if you check the .gitignore file, you can see that .env is excluded from push for security reason. 
 
 # REMEMBER TO BE IN THE LARAVEL FOLDER TO RUN ARTISAN COMMANDS!!
