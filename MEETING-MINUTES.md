@@ -70,9 +70,9 @@ Login system. Database, foundation of the webapp for next friday.
 
 **Team meeting #3 January 31, 2017**
 
-***1) Task division*** : 
- -Front End Team : 
- -Back End Team: 
+***1) Task division*** 
+ - Front End Team : 
+ - Back End Team: 
 
 **2)** ***REVISED*** goal of our project: 
 
