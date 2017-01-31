@@ -89,8 +89,7 @@ It allows students to find a study buddy that wants to study for the same course
   - Time slots availabilities
   - Students can decide if they want to study with one student only or in groups(Max 6?)
 ( - Students can decide if they want an online appointment or not? )
-(*-Embedding TeamViewer in web application?*) : 
--This will allow students to seek out for help from the TA/teacher if they need to ask questions. 
+  -Embedding TeamViewer in web application: This will allow students to seek out for help from the TA/teacher if they need to ask questions. 
 
 3) Plan for next sprint:
 
