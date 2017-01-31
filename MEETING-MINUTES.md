@@ -96,9 +96,10 @@ It allows students to find a study buddy that wants to study for the same course
 ***3) Plan for next sprint:***
 Should have a working model by next sprint.  
 
-Organize how the site will be put together.  (Design)
-Functionality and interaction of the components. (workflow).   
-Division of tasks.   
+***Today's discussion:***
+- Organize how the site will be put together.  (Design)
+- Functionality and interaction of the components. (workflow).   
+- Division of tasks.   
  
    
 
