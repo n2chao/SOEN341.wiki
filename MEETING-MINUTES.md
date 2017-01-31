@@ -115,24 +115,24 @@ Buddy Up
 *Discussion Forum?  
   
 **Front-end - Division of Tasks**  
+  
 Home page layout  
 * -
-* -
-* -
+* -  
+
 Scheduling page layout  
 * -
-* -
-* -
+* -  
+
 View Schedule page layout  
 * -
-* -
-* -
+* -  
+
 Match-Up page layout  
 * -
-* -
-* -
+* -  
+
 TA/Professor time booking page layout  
 * -
-* -
-* -
+* -  
 	
