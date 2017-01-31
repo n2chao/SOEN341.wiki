@@ -93,5 +93,36 @@ It allows students to find a study buddy that wants to study for the same course
 
 3) Plan for next sprint:
 
+Organize how the site will be put together. 
+Functionality and interaction of the components. (workflow).
+Division of tasks.
+Should have a working model by next sprint.
 
 
+**Backend -Division of Tasks**
+	*Facebook API for sign in*
+		-
+		-
+		-
+	*Entering Schedule*
+		-
+		-
+		-
+	*Buddy Up*
+		-
+		-
+		-
+	*Discussion Forum?*
+
+**Front-end - Division of Tasks**
+	*Home page layout*
+		-
+	*Scheduling page layout*
+		-
+**View Schedule page layout**
+	-
+**Match-Up page layout**
+	-
+**TA/Professor time booking page layout**
+	-
+	
