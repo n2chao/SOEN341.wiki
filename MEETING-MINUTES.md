@@ -72,7 +72,7 @@ Login system. Database, foundation of the webapp for next friday.
 
 **Team meeting #3 January 31, 2017**
 
-**1) REVISED goal of our project: **
+**1) REVISED goal of our project:**
 
 - **Idea:** StudyBuddy is a web application that promotes e-learning, which makes students' learning process more gratifying.
 It allows students to find a study buddy that wants to study for the same course. It also allows them to book an appointment with the teacher assistant(TA) or the teacher for a specific course, depending on their common availabilities.
@@ -136,4 +136,4 @@ TA/Professor time booking page layout
 * -  
 
 **4) Plan for next sprint:**
- -**Should have a working model by next sprint. **
+ - **Should have a working model by next sprint.**
