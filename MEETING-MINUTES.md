@@ -67,6 +67,7 @@ Doodle - organizes schedules.
 
 Due (next friday):
 Login system. Database, foundation of the webapp for next friday.
+
 ----------------------------------------------
 
 **Team meeting #3 January 31, 2017**
