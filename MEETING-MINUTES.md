@@ -81,7 +81,7 @@ It allows students to find a study buddy that wants to study for the same course
 
 - **Features of the website:**
 
-*Login with Facebook* account, without having to create an account
+*-Login with Facebook* account, without having to create an account
 (perhaps, adding a sign up as well, since not every students have a Facebook account?)
 
 *-Schedule matching system* : 
