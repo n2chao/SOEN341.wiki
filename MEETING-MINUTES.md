@@ -1,4 +1,4 @@
-Welcome to the SOEN341 wiki!
+3Welcome to the SOEN341 wiki!
 
 **Meeting #1 January 25, 2017 - 10:00am**
 
@@ -67,3 +67,28 @@ Doodle - organizes schedules.
 
 Due (next friday):
 Login system. Database, foundation of the webapp for next friday.
+
+**Team meeting #3 January 31, 2017**
+
+1) Task division : 
+Front End Team : 
+Back End Team: 
+
+2) ***REVISED*** goal of our project: 
+
+Idea: StudyBuddy is a web application that promotes e-learning, which makes students' learning process more gratifying.
+It allows students to find a study buddy that wants to study for the same course. It also allows them to book an appointment with the teacher assistant(TA) or the teacher for a specific course, depending on their common availabilities.
+
+Features of the website:
+-Login with Facebook account, without having to create an account
+(perhaps, adding a sign up as well, since not every students have a Facebook account?)
+-Schedule matching system : - Every students enter the course they want to study for
+                            - Time slots availabilities
+                            - Students can decide if they want to study with one student only or in groups(Max 6?)
+                           ( - Students can decide if they want an online appointment or not? )
+(-Embedding TeamViewer in web application?) : This will allow students to seek out for help from the TA/teacher if they need to ask questions. 
+
+3) Plan for next sprint:
+
+
+
