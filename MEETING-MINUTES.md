@@ -115,14 +115,14 @@ Should have a working model by next sprint.
 *Discussion Forum?*
 
 **Front-end - Division of Tasks**
-*Home page layout*
+Home page layout
 * -
-*Scheduling page layout*
+Scheduling page layout
 * -
-**View Schedule page layout**
+View Schedule page layout
 * -
-**Match-Up page layout**
+Match-Up page layout
 * -
-**TA/Professor time booking page layout**
+TA/Professor time booking page layout
 * -
 	
