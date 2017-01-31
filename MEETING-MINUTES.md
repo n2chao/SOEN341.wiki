@@ -100,19 +100,19 @@ Should have a working model by next sprint.
    
 
 **Backend -Division of Tasks**  
-*Facebook API for sign in  
-* -
-* -
-* -
-Entering Schedule  
-* -
-* -
-* -
-Buddy Up  
-* -
-* -
-* -
-*Discussion Forum?  
+Facebook API for sign in   
+* -  
+* -  
+
+Entering Schedule   
+* -  
+* -  
+
+Buddy Up    
+* -  
+* -  
+
+Discussion Forum?    
   
 **Front-end - Division of Tasks**  
   
