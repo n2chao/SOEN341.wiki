@@ -72,11 +72,7 @@ Login system. Database, foundation of the webapp for next friday.
 
 **Team meeting #3 January 31, 2017**
 
-***1) Task division*** 
- - Front End Team : 
- - Back End Team: 
-
-**2)** ***REVISED*** goal of our project: 
+**1)** ***REVISED goal of our project: *** 
 
 - **Idea:** StudyBuddy is a web application that promotes e-learning, which makes students' learning process more gratifying.
 It allows students to find a study buddy that wants to study for the same course. It also allows them to book an appointment with the teacher assistant(TA) or the teacher for a specific course, depending on their common availabilities.
@@ -94,16 +90,13 @@ It allows students to find a study buddy that wants to study for the same course
   - Embedding TeamViewer in web application: This will allow students who have physical disabilities, live far away, or have a busy schedule to seek out for help from the TA/teacher if they need to ask questions. This will make students, TA and teachers life easier, since it can be easily accessed wherever and whenever they want. 
 https://www.teamviewer.com/en/help/421-how-can-i-embed-teamviewer-in-my-website
 
-***3) Plan for next sprint:***
-***Should have a working model by next sprint. ***
 
-***Today's discussion:***
+***2) Today's discussion:***
 - Organize how the site will be put together.  (Design)
 - Functionality and interaction of the components. (workflow).   
 - Division of tasks.   
  
-   
-
+***3) Task division ***
 **Backend -Division of Tasks**  
 Facebook API for sign in   
 * -  
@@ -140,4 +133,6 @@ Match-Up page layout
 TA/Professor time booking page layout  
 * -
 * -  
-	
+
+***4) Plan for next sprint:***
+***Should have a working model by next sprint. ***
