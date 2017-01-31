@@ -99,39 +99,39 @@ Division of tasks.
 Should have a working model by next sprint.   
    
 
-**Backend -Division of Tasks**
-*Facebook API for sign in*
+**Backend -Division of Tasks**  
+*Facebook API for sign in  
 * -
 * -
 * -
-*Entering Schedule*
+Entering Schedule  
 * -
 * -
 * -
-*Buddy Up*
+Buddy Up  
 * -
 * -
 * -
-*Discussion Forum?*
-
-**Front-end - Division of Tasks**
-*Home page layout
+*Discussion Forum?  
+  
+**Front-end - Division of Tasks**  
+Home page layout  
 * -
 * -
 * -
-*Scheduling page layout
+Scheduling page layout  
 * -
 * -
 * -
-*View Schedule page layout
+View Schedule page layout  
 * -
 * -
 * -
-*Match-Up page layout
+Match-Up page layout  
 * -
 * -
 * -
-*TA/Professor time booking page layout
+TA/Professor time booking page layout  
 * -
 * -
 * -
