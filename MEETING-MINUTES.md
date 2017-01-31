@@ -76,13 +76,14 @@ Back End Team:
 
 2) ***REVISED*** goal of our project: 
 
-*Idea:* StudyBuddy is a web application that promotes e-learning, which makes students' learning process more gratifying.
+**Idea:** StudyBuddy is a web application that promotes e-learning, which makes students' learning process more gratifying.
 It allows students to find a study buddy that wants to study for the same course. It also allows them to book an appointment with the teacher assistant(TA) or the teacher for a specific course, depending on their common availabilities.
 
-*Features of the website:*
+**Features of the website:**
 
 *Login with Facebook* account, without having to create an account
 (perhaps, adding a sign up as well, since not every students have a Facebook account?)
+
 *-Schedule matching system* : 
   - Every students enter the course they want to study for
   - Time slots availabilities
