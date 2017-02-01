@@ -139,7 +139,8 @@ TA/Professor time booking page layout
 
  - **Should have a working model by next sprint.**
 
--Login 
+-Login
+ 
 FACEBOOK API
 Front End Layout
 
