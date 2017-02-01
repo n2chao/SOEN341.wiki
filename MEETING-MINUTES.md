@@ -135,5 +135,19 @@ TA/Professor time booking page layout
 * -
 * -  
 
-**4) Plan for next sprint:**
+**4) Plan for sprint 2**
  - **Should have a working model by next sprint.**
+-Login 
+FACEBOOK API
+Front End Layout
+
+Database:
+- Welcome Page
+- Meetings
+- Free time
+- Roles (Students, TA, Teacher)
+- Matching Algorithm  
+
+
+- Schedule (Classes)
+- 
