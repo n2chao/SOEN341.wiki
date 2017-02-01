@@ -146,8 +146,6 @@ Database:
 - Meetings
 - Free time
 - Roles (Students, TA, Teacher)
-- Matching Algorithm  
-
-
 - Schedule (Classes)
-- 
+
+Matching Algorithm  
