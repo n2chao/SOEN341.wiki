@@ -96,44 +96,11 @@ https://www.teamviewer.com/en/help/421-how-can-i-embed-teamviewer-in-my-website
 - Functionality and interaction of the components. (workflow).   
 - Division of tasks.   
  
+
+
+
 **3) Task division**
 
-**Backend -Division of Tasks**  
-Facebook API for sign in   
-* -  
-* -  
-
-Entering Schedule   
-* -  
-* -  
-
-Buddy Up    
-* -  
-* -  
-
-Discussion Forum?    
-  
-**Front-end - Division of Tasks**  
-  
-Home page layout  
-* -
-* -  
-
-Scheduling page layout  
-* -
-* -  
-
-View Schedule page layout  
-* -
-* -  
-
-Match-Up page layout  
-* -
-* -  
-
-TA/Professor time booking page layout  
-* -
-* -  
 
 **4) Plan for sprint 2**
 
