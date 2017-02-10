@@ -128,7 +128,7 @@ In this chart, the project is broken up into the major EPICS. Each Epic is then 
 
 A discussion of each of the tasks/User Stories took place and the difficulties will be filled in on GitHub.
 
-/Users/Paul/Desktop/Screen Shot 2017-02-10 at 8.59.22 AM.png
+
 
 ---------------------------------------------------------------
 SCRUM Meeting Feb 9th, 2017
