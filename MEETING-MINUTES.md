@@ -118,4 +118,59 @@ Database:
 - Roles (Students, TA, Teacher)
 - Schedule (Classes)
 
-Matching Algorithm  
+Matching Algorithm 
+
+----------------------------------------------------------
+Meeting Feb 2nd, 2017
+
+
+In this chart, the project is broken up into the major EPICS. Each Epic is then given a difficulty level. This encompasses all of the tasks and User Stories associated with the Epic. The group has decided to go the route of trying to get a fully functional site within the next sprint (sprint 2). This is the reason that many of the tasks are of high priority (based on 100).
+
+A discussion of each of the tasks/User Stories took place and the difficulties will be filled in on GitHub.
+
+/Users/Paul/Desktop/Screen Shot 2017-02-10 at 8.59.22 AM.png
+
+---------------------------------------------------------------
+SCRUM Meeting Feb 9th, 2017
+
+The following are notes taken from a 30 minute SCRUM meeting where each member explained where they were in the progress of their tasks and User Stories, what they were planning to do next, and if they needed any advice or assistance.
+
+-Johnny
+In charge of dashboard.
+Wants top bar, but then wants dashboard controls on the side.
+Discussing solution for nav bar:
+Nav stack - can divide page into two
+Nav flex column?
+Building the Dash page.
+
+-Ali
+php and html for landing page/home page.
+Blue background with box. 
+Change tasks - work on another page/task
+
+-Ho Man
+Scheduling front end and back end
+schedule making - 2 digits, the first is the day starting Sunday (0) and the second is the Hour(0) midnight AM
+Make the table smaller by taking out checkbox. 
+Can make square smaller and condense the table.
+create a bit string of the days/hours and do the comparison with the string.
+Routes idea:
+user/username and will route you to schedule for that person.
+idea: Each hour goes darker as you click it -> instead of a checkbox.
+
+-Patrick
+user table
+course table
+enrolment table
+Set up relationship between tables.
+Get it working for now with one school.
+Later on try adding a second school.
+
+-Paul
+Created templates
+Set up layout for meeting with an instructor
+trying to get information from the db to display
+
+-Nathan
+Linked Facebook button
+Trying to get it to update db. 
