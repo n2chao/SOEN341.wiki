@@ -174,3 +174,30 @@ trying to get information from the db to display
 -Nathan
 Linked Facebook button
 Trying to get it to update db. 
+
+---------------------------------------------------------
+
+Meeting with TA - February 10, 2017
+
+Discussion on SPRINT 2 requirements.
+
+*BurnDown Chart and Git Issues:*
+Each User Story is written and the its difficulty judged with the Fibonacci scale.
+However each User Story will have tasks associated with it.
+Must create tasks for each User Story. Those in charge of the User Story must create their respective tasks.
+Must break down current ratings from epics into User Stories based on discussions.
+Use radekstepan to generate burn-down track chart based on Milestones/Issues.
+
+*TRAVIS CI - Continuous Integration (testing):*
+This initial set up should test just to make sure the site is not broken.
+Unit testing can come in sprint 3. PHPUnit might be a way to do this.
+
+*UPDATE READ-ME:*
+Update read-me file with goal of the project.
+
+*Plan SPRINT 3:*
+Need to do a breakdown of User Stories and tasks for SPRINT 3. Part of the evaluation criteria.
+
+Nothing needed to be shown for this meeting.
+
+-------------------------------------------------------------------------
