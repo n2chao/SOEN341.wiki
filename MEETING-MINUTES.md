@@ -131,7 +131,7 @@ A discussion of each of the tasks/User Stories took place and the difficulties w
 
 
 ---------------------------------------------------------------
-SCRUM Meeting Feb 9th, 2017
+**SCRUM Meeting Feb 9th, 2017**
 
 The following are notes taken from a 30 minute SCRUM meeting where each member explained where they were in the progress of their tasks and User Stories, what they were planning to do next, and if they needed any advice or assistance.
 
@@ -177,25 +177,25 @@ Trying to get it to update db.
 
 ---------------------------------------------------------
 
-Meeting with TA - February 10, 2017
+**Meeting with TA - February 10, 2017**
 
 Discussion on SPRINT 2 requirements.
 
-*BurnDown Chart and Git Issues:*
+**BurnDown Chart and Git Issues:**
 Each User Story is written and the its difficulty judged with the Fibonacci scale.
 However each User Story will have tasks associated with it.
 Must create tasks for each User Story. Those in charge of the User Story must create their respective tasks.
 Must break down current ratings from epics into User Stories based on discussions.
 Use radekstepan to generate burn-down track chart based on Milestones/Issues.
 
-*TRAVIS CI - Continuous Integration (testing):*
+**TRAVIS CI - Continuous Integration (testing):**
 This initial set up should test just to make sure the site is not broken.
 Unit testing can come in sprint 3. PHPUnit might be a way to do this.
 
-*UPDATE READ-ME:*
+**UPDATE READ-ME:**
 Update read-me file with goal of the project.
 
-*Plan SPRINT 3:*
+**Plan SPRINT 3:**
 Need to do a breakdown of User Stories and tasks for SPRINT 3. Part of the evaluation criteria.
 
 Nothing needed to be shown for this meeting.
