@@ -201,3 +201,51 @@ Need to do a breakdown of User Stories and tasks for SPRINT 3. Part of the evalu
 Nothing needed to be shown for this meeting.
 
 -------------------------------------------------------------------------
+**SCRUM Minutes Feb 14, 2017**
+
+**-Ho Man:**
+Finish scheduling backend by tomorrow. Save it into the database.
+
+**-Patrick:**
+back end is complete, delete and add any number of courses.
+Mock UI to test.
+
+**-Johnny:**
+Dashboard template
+finding ways to display matched students.
+
+**-Paul:**
+Created UI for selecting a teacher and selecting a matching time.
+Currently does not display matching time, but only email of selected teacher.
+The controllers are in place for matching.
+Possible editing required for controllers and models.
+Created a mock user table to import for testing.
+
+
+**-Nathan:**
+Login Facebook done.
+Travis test. Run a new build after a pull request. Test if it works or not.
+
+
+**-Karine:**
+add up to 7 courses
+add and remove courses.
+add courses as a dropdown (list of dropdown courses)
+Hook up both branches (courses, karine-courses) to make it functional.
+
+**-Ali:**
+Has updated read-me document.
+Will be assigned choosing a course to find a buddy and listing of matching buddies.
+
+**-Amadou:**
+Will be assigned choosing a course to find a buddy and listing of matching buddies.
+
+**-SPRINT 3:**
+Discussion about necessary user stories (what is to be completed).
+Added stories to SPRINT 3. The difficulty will be assessed at the beginning of SPRINT 3 (end of the week).
+Mid-SPRINT we will try to begin to add issues for SPRINT 4 to get ahead on the planning.
+SPRINT 3 will rely on getting the matching algorithm set up. Most of the pages/functions use this.
+Back end should be up and running.
+
+**-Other:**
+Ran through requirements for SPRINT 2.
