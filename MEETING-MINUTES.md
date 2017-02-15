@@ -128,6 +128,9 @@ In this chart, the project is broken up into the major EPICS. Each Epic is then 
 
 A discussion of each of the tasks/User Stories took place and the difficulties will be filled in on GitHub.
 
+Link to Burndown Charts:
+https://docs.google.com/spreadsheets/d/1XJVPkzoddaY0HJMaGUNn_-xZByVyE6RBzXC0nnBDX_g/edit#gid=298116467
+
 
 
 ---------------------------------------------------------------
