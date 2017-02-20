@@ -6,7 +6,7 @@
 
 
 **There is a scroll bar on the code below**
-*feel free to add comments or ideas*
+*-feel free to add comments or ideas*
 
 
 
