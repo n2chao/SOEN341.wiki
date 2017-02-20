@@ -5,6 +5,9 @@
 //Finding time for two students to get together is slightly easier as the time students agree to get together does not have to be removed from their free time. So the concept of "the week you are looking at" does not have to be applied. The algorithm can just check available times that match for the established schedule and the students can then figure out whether or not it is possible to actually meet based on their other plans. In short the below code can be used for finding a buddy as well.
 
 
+**There is a scroll bar on the code below**
+*feel free to add comments or ideas*
+
 
 
         $user = Auth::user(); //Get current user
