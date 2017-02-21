@@ -252,6 +252,7 @@ Back end should be up and running.
 
 **-Other:**
 Ran through requirements for SPRINT 2.
+
 --------------------------------------------------------------
 
 NOTES: TA MEETING Feb 17, 2017
