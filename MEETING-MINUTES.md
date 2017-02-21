@@ -252,3 +252,32 @@ Back end should be up and running.
 
 **-Other:**
 Ran through requirements for SPRINT 2.
+--------------------------------------------------------------
+
+NOTES: TA MEETING Feb 17, 2017
+
+Demonstration:
+Added social login using Facebook 
+Set up availabilities calendar - with checkboxes
+set up UI so you can select multiple times in one selection. (improve UI)
+Find an instructor grabs TAs and Teachers to a list
+Adding courses from the database to the user profile
+
+
+Breakdown Review:
+Demonstrating Epic/User Story for selecting available time.
+
+**Reference the task in each _commit_.** That way it becomes traceable. Not just for every merge.
+Document every single commit with an issue whether it be a separate issue or related back to a User Story.
+
+Travis CI for continuous integration-> initial set up completed. 
+
+Usually have two people review and comment on a pull request before merging to master.
+
+Create labels on each task for remaining hours when creating turndown chart to make more progressive
+
+Sprint 3 Objective:
+Create login progression when creating a new user.
+be able to create matches from data in tables and display that information.
+
+
