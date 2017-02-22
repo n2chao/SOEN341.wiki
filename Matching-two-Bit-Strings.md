@@ -35,7 +35,7 @@
         {
             if($matchTime[$i] == 1)
             {
-                //divide, modulous the position number of each "1" in matchTime to calculate Day and Time from the enums for         displaying.
+                //divide, modulous the position number of each "1" in matchTime to calculate Day and Time from the enums for displaying.
                 $availMatch[$i] = $weekDay[$i/24] . " " . $weekHour[$i % 24]; 
             }
         }
