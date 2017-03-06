@@ -281,4 +281,20 @@ Sprint 3 Objective:
 Create login progression when creating a new user.
 be able to create matches from data in tables and display that information.
 
+----------------------------------------------------------
 
+MEETING MINUTES Feb 21st:  If you are not working on something yet, please grab a user-Story/Task that Patrick had randomly assigned to someone on friday (just take possession of the task… or if you are not sure if that person is working on it, just ask). Sprint 3 is due MARCH 8th. It would be nice to have a working site up by the beginning of next week.
+ 
+Currently: Karine and Patrick working on Front/Back end for selecting courses. Nathan has a script that pulls all of the Engineering/Comp Sci courses. I’m working on Front/back end for meeting an instructor. Ali working on the page that displays user's classes to select in order  to find a student to buddy with. Amadou working on the page that displays the list of matched students to choose from in order to buddy up.
+
+---------------------------------------------------------------
+
+NOTES: TA MEETING March 3, 2017
+
+Went over the requirements for Sprint 3:
+
+-Make diagram of structure: MVC 
+-Unit tests to show for next week.
+
+Explained the necessary requirements for the project model.
+Demonstration of the Instructor page as it demonstrates the matched available times for both the user and the instructor.
