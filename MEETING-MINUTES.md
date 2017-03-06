@@ -298,3 +298,14 @@ Went over the requirements for Sprint 3:
 
 Explained the necessary requirements for the project model.
 Demonstration of the Instructor page as it demonstrates the matched available times for both the user and the instructor.
+
+---------------------------------------------------------------
+
+NOTES: Meeting March 5th, 2017
+
+-Code review for scheduling function done in `instructorMeets` branch
+-Code review for meeting back-end work done in `meetings` branch
+
+Decided that branches `instructorMeet` and `meetings` should be merged.
+
+---------------------------------------------------------------
