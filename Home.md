@@ -6,4 +6,5 @@ SPRINT 2 : See planning and burndown chart outlined in the `Sprint Planning Doc`
 
 SPRINT 3 : See planning and burndown chart outlined in the `Sprint Planning Doc`.
 
+SPRINT 4 : See planning chart in the `Sprint Planning Doc`.
 
