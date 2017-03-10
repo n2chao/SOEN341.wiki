@@ -8,3 +8,7 @@ SPRINT 3 : See planning and burndown chart outlined in the `Sprint Planning Doc`
 
 SPRINT 4 : See planning chart in the `Sprint Planning Doc`.
 
+
+Architecture Diagram:
+
+![](https://github.com/n2chao/SOEN341/blob/meetings/app/public/Find_Buddy_App.jpg)
