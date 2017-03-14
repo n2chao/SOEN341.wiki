@@ -323,3 +323,28 @@ Showed the Project Architect chart, now located on the main Wiki page.
 Continuous integration is set up.
 
 Must focus now on validation and testing.
+
+------------------------------------------------------------
+
+**Meeting Minutes: Monday, March 13th, 2017**
+
+Final version of the branch.
+
+Initial User setup Finished? May need to fix the path to the course page in the routes.
+
+Courses - need to fix the ID for courses to work with the current table layout.
+
+Update free-time scheduler with multiple select boxes.
+
+When the date passes, the meeting should close automatically. (Paul, Patrick)
+
+Rating system - Front End, Back End (Ho Man, Karine)
+
+Email notification - On the back-log for sprint 5 possible.
+
+Testing done by the person who did the feature.
+Create task for every unit test and Acceptance test.
+
+Everyone - Random Site Testing for validation and bug fixes.
+Unit testing - for backend features.
+Acceptance Testing - For each user story - can be automated. (need more information from teacher on this testing).
