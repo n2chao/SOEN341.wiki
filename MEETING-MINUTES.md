@@ -309,3 +309,17 @@ NOTES: Meeting March 5th, 2017
 Decided that branches `instructorMeet` and `meetings` should be merged.
 
 ---------------------------------------------------------------
+
+**TA Meeting: Friday March 10th, 2017**
+
+All parts of the website are more or less finished. Provided an example of much of the functionality to the TA. All that remains is tying the various pages together to have a fully functional site.
+
+Needs to be more consistency in the commits. A commit should include a clear description of what is being changed and should be appropriately linked to the issues on GitHub.
+
+Need to ensure that user stories do not have times associated with them, only tasks should have times associated with them and that way time is not being double counted.
+
+Showed the Project Architect chart, now located on the main Wiki page.
+
+Continuous integration is set up.
+
+Must focus now on validation and testing.
