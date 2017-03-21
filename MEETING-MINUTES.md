@@ -348,3 +348,42 @@ Create task for every unit test and Acceptance test.
 Everyone - Random Site Testing for validation and bug fixes.
 Unit testing - for backend features.
 Acceptance Testing - For each user story - can be automated. (need more information from teacher on this testing).
+
+------------------------------------------------------------
+
+**Meeting Minutes: Monday, March 20th, 2017**
+
+Goal : Go over tasks and progress for Sprint 4.
+
+Unit tests completed :
+
+* Matching algorithm, time functions
+
+Unit tests to be completed : 
+
+* Scheduling
+
+* Meetings and Meeting Requests
+
+* Course enrollments
+
+* User registration
+
+Unit tests issue :
+
+* tests are not running automatically on Travis CI
+
+Code Standardization :
+
+* Since code editors have different standards (indentation, brackets), perhaps an automatic code formatter can be used
+
+* Adhere to Laravel best practices
+
+* Comment code where possible to improve readability
+
+BookedMeetingTraits complete, pull request created (covers student and instructor meetings)
+
+User setup to be revamped using the Intro.js library
+
+Discussion about acceptance testing templates, individual to each user story (for Sprint 5)
+
