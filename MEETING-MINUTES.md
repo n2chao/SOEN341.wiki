@@ -362,6 +362,7 @@ Agenda: Ask about requirements for Sprint 4.
 *The Acceptance testing has been pushed until the following sprint as per the Professor. The acceptance testing can be done manually. Find a chart online. Create acceptance test for each `User Story` (all important ones). The chart can contain both a `happy path` and an `error path`.
 
 ![](http://cdn2.softwaretestinghelp.com/wp-content/qa/uploads/2012/12/Test-case-example.jpg)
+http://www.softwaretestinghelp.com/test-case-template-examples/
 
 ------------------------------------------------------------
 
