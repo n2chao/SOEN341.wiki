@@ -351,6 +351,20 @@ Acceptance Testing - For each user story - can be automated. (need more informat
 
 ------------------------------------------------------------
 
+**Meeting Minutes: Friday, March 17th, 2017**
+
+Agenda: Ask about requirements for Sprint 4.
+
+* Coding style must be enforced. We can use coding standards online or create our our standard for the code. In general it must be consistent.
+
+* Second requirement is having unit tests to test major features of the site. Unit tests are for individual chunks of code.
+
+*The Acceptance testing has been pushed until the following sprint as per the Professor. The acceptance testing can be done manually. Find a chart online. Create acceptance test for each `User Story` (all important ones). The chart can contain both a `happy path` and an `error path`.
+
+![](http://cdn2.softwaretestinghelp.com/wp-content/qa/uploads/2012/12/Test-case-example.jpg)
+
+------------------------------------------------------------
+
 **Meeting Minutes: Monday, March 20th, 2017**
 
 Goal : Go over tasks and progress for Sprint 4.
@@ -386,4 +400,3 @@ BookedMeetingTraits complete, pull request created (covers student and instructo
 User setup to be revamped using the Intro.js library
 
 Discussion about acceptance testing templates, individual to each user story (for Sprint 5)
-
