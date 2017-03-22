@@ -12,3 +12,16 @@ SPRINT 4 : See planning chart in the `Sprint Planning Doc`.
 Architecture Diagram:
 
 ![](https://github.com/n2chao/SOEN341/blob/meetings/app/public/Find_Buddy_App.jpg)
+
+**php Coding Style Standard**
+
+Overview of Custom PHP Style Standard:
+1.	Code indentation uses tabs.
+2.	No hard limit on line length.
+3.	One blank line after the opening php tag.
+4.	One blank line after `namespace` declaration.
+5.	Opening braces go on next line for all functions and classes.
+6.	Opening braces go on the same line for control flow statements.
+7.	Visibility declared on all methods.
+8.	Variables are declared using camelCase style.
+9.	No closing php tag on files that are only php.
