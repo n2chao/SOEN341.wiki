@@ -401,3 +401,15 @@ BookedMeetingTraits complete, pull request created (covers student and instructo
 User setup to be revamped using the Intro.js library
 
 Discussion about acceptance testing templates, individual to each user story (for Sprint 5)
+
+------------------------------------------------------------
+
+**Meeting with TA: Monday, March 24th, 2017**
+
+Demo of new functions including
+* python script to get concordia's available courses
+* matching algorithm for student-student and instructor-student meetings
+* student-student meeting requests
+* available times exclude slots where meetings have been scheduled (bug)
+* overview of unit tests
+* seeding the database with users, schedules, and courses
