@@ -413,3 +413,16 @@ Demo of new functions including
 * available times exclude slots where meetings have been scheduled (bug)
 * overview of unit tests
 * seeding the database with users, schedules, and courses
+
+-----------------------------------------------------------------
+
+**Short Meeting/Discussion: Thursday, March 30th, 2017**
+
+-Discussion about Acceptance Testing.
+* How to execute it.
+* What should be included
+* The format of the acceptance test.
+* Agreement on implementation using form.
+* Required fields for a test. We will include Nominal Path and Alternate path in a single test.
+* Pass fail tags to be included on GitHub for the evaluation of the user story.
+* Allocate 2-3 users tories per person.
