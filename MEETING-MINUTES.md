@@ -445,6 +445,8 @@ Discussion about setup of user roles (titles).
 * Compromise by adding logic in view file
 
 Assignment of Acceptance Testing for User Stories.
+
+Acceptance Testing Template : https://docs.google.com/spreadsheets/d/1fjRnq2Zm_P4fzFNMNYV7IJmeX-d1Ulo60TZEzTmS9tg/edit#gid=0
 * #7 - Paul
 * #8 - Ho Man
 * #9 - Ali
