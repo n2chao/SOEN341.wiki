@@ -425,4 +425,43 @@ Demo of new functions including
 * Agreement on implementation using form.
 * Required fields for a test. We will include Nominal Path and Alternate path in a single test.
 * Pass fail tags to be included on GitHub for the evaluation of the user story.
-* Allocate 2-3 users tories per person.
+* Allocate 2-3 user stories per person.
+
+-----------------------------------------------------------------
+
+**Online Meeting/Discussion: Sunday, April 2nd, 2017**
+
+Review of unit testing, should cover most application logic across 
+* Controllers
+* Traits
+
+Discussion about static code analysis, options include
+* Built in PHP analyzer
+* PHP-Linter
+
+Demo of setup wizard, pull request to be created.
+
+Discussion about setup of user roles (titles).
+* Compromise by adding logic in view file
+
+Assignment of Acceptance Testing for User Stories.
+* #7 - Paul
+* #8 - Ho Man
+* #9 - Ali
+* #30 - Paul
+* #45 - Nathan
+* #38 - Amadou
+* #47 - Karine
+* #48 - Karine
+* #49 - Ho Man
+* #50 - Ho Man
+* #51 - Ho Man
+* #57 - Paul
+* #58 - Paul
+* #59 - Johnny
+* #81 - Ali
+* #86 - Patrick
+* #130 - Amadou
+* #135 - Patrick
+* #123 - Johnny
+* #146 - Nathan
