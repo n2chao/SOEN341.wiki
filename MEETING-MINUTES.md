@@ -431,11 +431,11 @@ Demo of new functions including
 
 **Meeting with TA: Friday, March 31st, 2017**
 
-*An explanation was given for what was needed for sprint 5.
-*Need to do more unit tests.
-*Need to have Acceptance tests for every user story. We may also include regression acceptance tests.
-*It is important that people who did not contribute as much have some commits for this week to add to the project.
-*We are planning to do UI updates for this week mainly.
+* An explanation was given for what was needed for sprint 5.
+* Need to do more unit tests.
+* Need to have Acceptance tests for every user story. We may also include regression acceptance tests.
+* It is important that people who did not contribute as much have some commits for this week to add to the project.
+* We are planning to do UI updates for this week mainly.
 
 
 -----------------------------------------------------------------
