@@ -461,7 +461,7 @@ Acceptance Testing Template : https://docs.google.com/spreadsheets/d/1fjRnq2Zm_P
 * #7 - Paul
 * #8 - Ho Man
 * #9 - Ali
-* #30 - Paul
+* #46 - Paul
 * #45 - Nathan
 * #38 - Amadou
 * #47 - Karine
