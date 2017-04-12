@@ -27,8 +27,9 @@ Overview of Custom PHP Style Standard:
 9.	No closing php tag on files that are only php.
 
 
+
 See Burndown charts for each sprint as well as the Final Burndown chart: 
 
-http://radekstepan.com/burnchart/#!/n2chao/SOEN341
+Burndown charts: http://radekstepan.com/burnchart/#!/n2chao/SOEN341
 
-![](https://github.com/n2chao/SOEN341/blob/paul-working-branch/app/public/img/Project_burndown.png)
+![Final Project Burndown](https://github.com/n2chao/SOEN341/blob/paul-working-branch/app/public/img/Project_burndown.png)
