@@ -31,4 +31,4 @@ See Burndown charts for each sprint as well as the Final Burndown chart:
 
 http://radekstepan.com/burnchart/#!/n2chao/SOEN341
 
-![](SOEN341/app/public/img/Project_burndown.png)
+![](https://github.com/n2chao/SOEN341/blob/paul-working-branch/app/public/img/Project_burndown.png)
