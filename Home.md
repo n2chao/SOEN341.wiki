@@ -25,3 +25,10 @@ Overview of Custom PHP Style Standard:
 7.	Visibility declared on all methods.
 8.	Variables are declared using camelCase style.
 9.	No closing php tag on files that are only php.
+
+
+See Burndown charts for each sprint as well as the Final Burndown chart: 
+
+http://radekstepan.com/burnchart/#!/n2chao/SOEN341
+
+![](SOEN341/app/public/img/Project_burndown.png)
